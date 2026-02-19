@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pandas
+pypdf
+scikit-learn
+python-multipart
